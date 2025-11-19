@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagos</title>
+    <link rel="stylesheet" href="../css/payments.css">
+</head>
+<body>
+    <header>
+        <h1>Pago Seguro</h1>
+    </header>
+    <nav>
+        <!-- Seccion de navegacion -->
+    </nav>
+    <section>
+        <div class="container">
+            <div class="card-section">
+                <img src="../img/tarjetaCredito.png" alt="imagen no disponible" class="card-image">
+            </div>
+            <div class="form-section">
+                <h2>Detalle del pago</h2>
+                
+                <!-- Mensaje de éxito -->
+                <div class="success-message" id="success-message">
+                    <span>✓ ¡Pago procesado exitosamente!</span>
+                </div>
+                
+                <form id="card-form">
+                    <label for="Name-Card">Nombre del titular</label>
+                    <input type="text" id="Name-Card" name="Name-Card" required placeholder="Ariel Elizalde">
+                    <span class="error-message" id="error-name"></span>
+                    
+                    <label for="Card-Number">Número de tarjeta</label>
+                    <input type="number" id="Card-Number" name="Card-Number" maxlength="16" required placeholder="1234 4565 7897 7898">
+                    <span class="error-message" id="error-card"></span>
+                    
+                    <div class="container2">
+                    <label for="Expiration-Date">Fecha de expiración</label>
+                    <label for="CVV">CVV</label>
+                    <input type="date" id="Expiration-Date" name="Expiration-Date" required>
+                    <input type="password" id="CVV" name="CVV" maxlength="3" required placeholder="123">
+                    <span class="error-message" id="error-date"></span>
+
+                    <span class="error-message" id="error-cvv"></span>
+                    </div>
+
+                    
+                    <button type="submit">Pagar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Pago Seguro. Todos los derechos reservados.</p>
+    </footer>
+    
+    <!-- Script al final para asegurar que el DOM esté cargado -->
+    <script src="../js/payments.js"></script>
+</body>
+</html>

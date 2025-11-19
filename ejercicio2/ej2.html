@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego Pokémon</title>
+    <link rel="stylesheet" href="ej2.css">
+</head>
+<body>
+    <header>
+        <div class="rectangulo-azul">
+            <p id="puntaje">Puntaje: 0</p>
+        </div>
+        <div class="rectangulo-amarillo">
+            <p id="intentos">Intentos: 0</p>
+        </div>
+        <h1>Selecciona el nombre de Pokémon correcto</h1>
+    </header>
+    
+    <nav>
+        <button class="btn-pokemon" data-pokemon="excadrill">excadrill</button>
+        <button class="btn-pokemon" data-pokemon="pikachu">pikachu</button>
+        <button class="btn-pokemon" data-pokemon="charmander">charmander</button>
+        <button class="btn-pokemon" data-pokemon="bulbasaur">bulbasaur</button>
+    </nav>
+    
+    <section>
+        <div class="contenedor-imagenes">
+            <img id="pokemon-silueta" class="pokemon-img" src="../img/pokemonOculto.png" alt="Silueta Pokémon">
+            <img id="pokemon-visible" class="pokemon-img oculto" src="../img/pokemonVisible.png" alt="Pokémon Excadrill">
+        </div>
+        
+        <div id="mensaje-correcto" class="mensaje oculto">
+            Felicitaciones, has seleccionado la opción correcta
+        </div>
+        
+        <div id="mensaje-incorrecto" class="mensaje oculto">
+            Pokémon incorrecto, intentalo nuevamente
+        </div>
+    </section>
+    
+    <footer>
+        <button id="btn-reiniciar">Reiniciar Juego</button>
+    </footer>
+    
+    <script src="ej2.js"></script>
+</body>
+</html>
